@@ -5,7 +5,7 @@ Prin topologia unei rețele se înțelege modul de interconectare a calculatoare
 
 ![](https://i2.wp.com/systemzone.net/wp-content/uploads/2017/09/network-topology.png?w=600&ssl=1)
 
-## a) Topologia punct la punct ( point-to-point)
+## a) Topologia punct la punct (point-to-point)
 > cea mai simplă topologie, dar şi cu redundanţă minimă (redundanţa = 0, nu există nicio legătură de rezervă) → fiabilitate scazută.
 
 ## b) Topologia magistrală (bus)
