@@ -1,7 +1,7 @@
 # Aplicație pentru descoperirea unei topologii de rețea pe baza mecanismului de comunicație RIPv2
 
 
-## **_Profesor coordonator:	**	_			                
+## **_Profesor coordonator:	_**                
 Nicolae-Alexandru Botezatu
 
 ## **_Studenți:_**
