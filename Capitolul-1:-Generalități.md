@@ -39,19 +39,19 @@
 
 # 1.5 Timere
 * Update Timer:
-> Valorea implicită: 30s;
-> Timpul dintre update-urile periodice;
+> Valorea implicită: 30s.
+> Timpul dintre update-urile periodice.
 * Invalid Timer:
-> Valoarea implicită: 180s;
-> Specifică cât timp o rută din tabelul de rutare poate exista fără a fi updatată;
-> După ce expiră, metrica pentu ruta respectivă va fi setată pe 16( făcând destinatia de neatins) și este activat hold-down timer;
+> Valoarea implicită: 180s.
+> Specifică cât timp o rută din tabelul de rutare poate exista fără a fi actualizată.
+> După ce expiră, metrica pentru ruta respectivă va fi setată pe 16( făcând destinația de neatins) și este activat hold-down timer.
 * Flush Timer:
-> Valorea implicită: 240s;
-> După ce expiră, ruta va fi ștearsă din tabelul de rutare corespunzător;
+> Valorea implicită: 240s.
+> După ce expiră, ruta va fi ștearsă din tabelul de rutare corespunzător.
 * Hold-down Timer:
-> Valoarea implicită: 180s;
-> Când RIP primește informații despre o rută invalidă, este activat acest timer pentru ea;
-> RIP începe să anunțe că ruta este invalidă;
-> Cât timp este activ nu se pot face update-uri pentru ruta respectivă, deci permite stabilizarea ei;
+> Valoarea implicită: 180s.
+> Când RIP primește informații despre o rută invalidă, este activat acest timer pentru ea.
+> RIP începe să anunțe că ruta este invalidă.
+> Cât timp este activ nu se pot face update-uri pentru ruta respectivă, deci permite stabilizarea ei.
 
 
