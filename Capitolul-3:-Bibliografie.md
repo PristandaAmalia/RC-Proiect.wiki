@@ -1,11 +1,11 @@
-https://ro.wikipedia.org/wiki/RIP
-https://www.techrepublic.com/article/cisco-administration-101-know-the-basics-about-ripv2/
-https://networkencyclopedia.com/routing-information-protocol-rip/
-https://www.ict.tuwien.ac.at/lva/384.081/infobase/P40-RIP_v4-6.pdf
-http://ham.elcom.pub.ro/rs/platf/rs-lab2.pdf
-http://193.226.51.37/down/cisco/ccna2/C7.pdf
-http://calin.comm.pub.ro/Didactice/ARI/Notite%20curs/Prez/Ro/ARI_R_c4_Topol.pdf
-http://retele-de-calculatoare.weebly.com/21-topologia-retelelor.html
-https://www.scritub.com/stiinta/informatica/retele/Topologii-de-retea51637.php
-https://www.yumpu.com/ro/document/read/39837221/4-retele-de-calculatoare
-https://wiki.dcae.pub.ro/index.php/Socket-uri_de_re%C8%9Bea
+* https://ro.wikipedia.org/wiki/RIP
+* https://www.techrepublic.com/article/cisco-administration-101-know-the-basics-about-ripv2/
+* https://networkencyclopedia.com/routing-information-protocol-rip/
+* https://www.ict.tuwien.ac.at/lva/384.081/infobase/P40-RIP_v4-6.pdf
+* http://ham.elcom.pub.ro/rs/platf/rs-lab2.pdf
+* http://193.226.51.37/down/cisco/ccna2/C7.pdf
+* http://calin.comm.pub.ro/Didactice/ARI/Notite%20curs/Prez/Ro/ARI_R_c4_Topol.pdf
+* http://retele-de-calculatoare.weebly.com/21-topologia-retelelor.html
+* https://www.scritub.com/stiinta/informatica/retele/Topologii-de-retea51637.php
+* https://www.yumpu.com/ro/document/read/39837221/4-retele-de-calculatoare
+* https://wiki.dcae.pub.ro/index.php/Socket-uri_de_re%C8%9Bea
