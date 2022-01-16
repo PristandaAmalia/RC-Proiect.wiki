@@ -25,6 +25,5 @@
 1.   IP adress: specifică adresa IP a destinației;
 1.   Subnet Mask: conține informația de subrețea a destinației. Dacă acest câmp este 0 înseamnă ca nu a fost specificată nicio informație de subrețea la intrare;	
 1.   Next-hop: indică adresa IP a următoarei rețele intermediare (hop) către care sunt trimise pachetele. Daca acest câmp e setat la 0.0.0.0 adresa de la care se trimite update-ul este cel mai bun next-hop;
-1.   Metrica: indică câte routere intermediare au fost folosite pentru a ajunge la destinație;
-1.  Această valoare este între 1 si 15 pentru o rută validă sau 16 pentru o rută neaccesibilă sau infinită;
+1.   Metrica: indică câte routere intermediare au fost folosite pentru a ajunge la destinație. Această valoare este între 1 si 15 pentru o rută validă sau 16 pentru o rută neaccesibilă sau infinită;
 
