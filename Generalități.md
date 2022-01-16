@@ -17,3 +17,4 @@
 # 1.3 Forma unui mesaj de tip RIPv2
 
 
+![](https://www.linkpicture.com/view.php?img=LPic61e3f7f9974481412031966)
