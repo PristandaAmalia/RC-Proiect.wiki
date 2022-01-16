@@ -1,0 +1,3 @@
+# 1.1 RIPv2
+* Protocolul de Rutare a informatiei(RIP) este un protocol de rutare tip distanță-vector care presupune utilizarea ca metrică de rutare a numărului de pași de rutat, numit și hop count. Acest protocol previne apariția buclelor de rutare, utilizând o valoare limită maximă ca numar de pași de rutare pe calea de la sursă la destinație, această limită fiind în general 15
+* RIP este utilizat în scopul schimbului de informații de rutare între routerele dinamice pe rețelele IP(Internet Protocol) sau IPX(Internetwork Packet Exchange). Acesta a fost conceput în anul 1980 pentru a fi utilizat împreună cu protocolul XNS(Xerox Network System), dar cel mai frecvent este utilizat în rețelele de internet TCP/IP de dimensiuni mici și mijlocii
