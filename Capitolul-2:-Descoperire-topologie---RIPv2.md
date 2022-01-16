@@ -4,7 +4,7 @@ Vom utiliza socket-uri UDP.
 > Protocolul UDP este un serviciu neorientat conexiune: nu se stabilește o conexiune între client și server. În acest sens, serverul nu așteaptă apeluri de conexiune, ci așteaptă direct datagrame de la clienți. Nu se garantează ordinea primirii mesajelor și nici prevenirea pierderilor pachetelor. 
 > Mesajele, așa numitele datagrame, sunt trimise către alte gazde dintr-o rețea IP fără a fi nevoie de a configura în prealabil canale speciale de transmisie sau căi de date. Socket-ul UDP trebuie doar deschis pentru comunicare. Ascultă mesajele primite și trimite mesaje la cerere.
 
-În implementarea de față, fiecare interfață de pe ruter va fi un socket UDP.
+În implementarea de față, fiecare interfață de pe ruter va fi un socket UDP. 
 
 
 # 2.2 Verificare funcționalitate
