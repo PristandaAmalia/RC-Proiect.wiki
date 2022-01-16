@@ -18,3 +18,14 @@
 
 
 ![](https://www.linkpicture.com/view.php?img=LPic61e3f7f9974481412031966)
+
+*  Command: indică tipul pachetului, cerere sau răspuns. Cererea presupune ca routerul să trimită întreg sau o parte din tabelul de rutare. Mesajele de răspuns conțin intrări de rută. Mesajul de răspuns este setat periodic sau ca răspuns la o solicitare;
+*  Version: specifică versiunea de RIP. Este 2 pentru RIPv2 si 1 pentru RIPv1;
+*  Address Family Identifier: specifică familia de adrese. RIP este conceput pentru a transporta informații de rutare pentru mai multe protocoale. Fiecare intrare are un identificator de familie de adresă pentru a indica tipul de adresa specificat. Identificatorul familiei de adrese pentru IP este 2. AFI este setat 0xFFF pentru prima intrare pentru a specifica faptul că restul intrării conține informații de autentificare;
+*  Route Tag este utilizat în scopul marcării rutelor care au fost importante(redistribuite) din alte protocoale de rutare. În momentul în care un router primește informații despre o rețea ca fiind importantă, acesta va conserva valoarea acestui câmp;
+*  IP adress: specifică adresa IP a destinației;
+*  Subnet Mask: conține informația de subrețea a destinației. Dacă acest câmp este 0 înseamnă ca nu a fost specificată nicio informație de subrețea la intrare;	
+*  Next-hop: indică adresa IP a următoarei rețele intermediare (hop) către care sunt trimise pachetele. Daca acest câmp e setat la 0.0.0.0 adresa de la care se trimite update-ul este cel mai bun next-hop;
+*  Metric: indică câte routere intermediare au fost folosite pentru a ajunge la destinație;
+* Această valoare este între 1 si 15 pentru o rută validă sau 16 pentru o rută neaccesibilă sau infinită;
+
