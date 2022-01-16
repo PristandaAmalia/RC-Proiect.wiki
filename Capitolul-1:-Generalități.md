@@ -27,3 +27,31 @@
 1.   Next-hop: indică adresa IP a următoarei rețele intermediare (hop) către care sunt trimise pachetele. Daca acest câmp e setat la 0.0.0.0 adresa de la care se trimite update-ul este cel mai bun next-hop;
 1.   Metrica: indică câte routere intermediare au fost folosite pentru a ajunge la destinație. Această valoare este între 1 si 15 pentru o rută validă sau 16 pentru o rută neaccesibilă sau infinită;
 
+# 1.4 Cum funcționează
+*  După pornirea configurației nevolatile – memoria spune unui router care rulează protocolul RIP la ce rețea este conectat în mod direct. Ulterior această informație este încărcată in tabela sa de rutare;
+*  Routerele direct accesibile vor primi update-ul, își vor actualiza tabelele de rutare și vor genera propriile update-uri (actualizări de rutare) care vor reflecta modificările corespunzătoare;
+*  În cazul în care un update prezintă o valoare mai bună decât cea stocată în prezent în tabel, tabela de rutare trebuie actualizată cu această nouă informație. Această actualizare nu are grijă dacă expeditorul acesteia este, de asemenea, routerul care este în prezent selectat drept next-hop;
+*  Dacă o actualizare de rutare oferă o valoare mai rea decât cea stocată în prezent în tabel, tabela de rutare trebuie actualizată cu această informație dacă expeditorul acesteia este next-hop pentru această rețea(adresa next-hop din tabela este identică cu adresa sursă a update-ului). Actualizările de rutare cu o metrică mai rea sunt relevante doar dacă cineva de la acel router este menționat în intrarea efectivă în tabel;
+*  Mai pe scurt:
+ * *  Fiecare router deține un director, care indică către alte rețele(intrările next-hop din tabelă) fără a cunoaște exact locația acestora;
+* *   Datagramele urmează aceste “indicatoare” și în cele din urmă ating obiectivele lor;
+* *   Informațiile despre aceste indicatoare se bazează pe actualizările de rutare.
+
+# 1.5 Timere
+* Update Timer:
+ * * Valorea implicită: 30s;
+* *  Timpul dintre update-urile periodice;
+* Invalid Timer:
+*  * Valoarea implicită: 180s;
+* *  Specifică cât timp o rută din tabelul de rutare poate exista fără a fi updatată;
+* *  După ce expiră, metrica pentu ruta respectivă va fi setată pe 16( făcând destinatia de neatins) și este activat hold-down timer;
+* Flush Timer:
+* *  Valorea implicită: 240s;
+* *  După ce expiră, ruta va fi ștearsă din tabelul de rutare corespunzător;
+* Hold-down Timer:
+* *  Valoarea implicită: 180s;
+* *  Când RIP primește informații despre o rută invalidă, este activat acest timer pentru ea;
+* * RIP începe să anunțe că ruta este invalidă;
+* * Cât timp este activ nu se pot face update-uri pentru ruta respectivă, deci permite stabilizarea ei;
+
+
