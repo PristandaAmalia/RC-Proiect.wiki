@@ -17,7 +17,7 @@
 # 1.3 Forma unui mesaj de tip RIPv2
 
 
-![](https://www.linkpicture.com/view.php?img=LPic61e3f7f9974481412031966)
+![](https://selmanhaxhijaha.files.wordpress.com/2014/07/rip-formati.jpg)
 
 *  Command: indică tipul pachetului, cerere sau răspuns. Cererea presupune ca routerul să trimită întreg sau o parte din tabelul de rutare. Mesajele de răspuns conțin intrări de rută. Mesajul de răspuns este setat periodic sau ca răspuns la o solicitare;
 *  Version: specifică versiunea de RIP. Este 2 pentru RIPv2 si 1 pentru RIPv1;
