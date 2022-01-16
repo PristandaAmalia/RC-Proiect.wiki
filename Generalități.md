@@ -1,3 +1,10 @@
 # 1.1 RIPv2
 * Protocolul de Rutare a informatiei(RIP) este un protocol de rutare tip distanță-vector care presupune utilizarea ca metrică de rutare a numărului de pași de rutat, numit și hop count. Acest protocol previne apariția buclelor de rutare, utilizând o valoare limită maximă ca numar de pași de rutare pe calea de la sursă la destinație, această limită fiind în general 15
 * RIP este utilizat în scopul schimbului de informații de rutare între routerele dinamice pe rețelele IP(Internet Protocol) sau IPX(Internetwork Packet Exchange). Acesta a fost conceput în anul 1980 pentru a fi utilizat împreună cu protocolul XNS(Xerox Network System), dar cel mai frecvent este utilizat în rețelele de internet TCP/IP de dimensiuni mici și mijlocii
+# 1.2 Concepte de bază
+  *  Întreaga tabelă de rutare este trimisă la toate routerele conectate din 30 în 30 de secunde
+*    RIPv2 aduce în plus față de RIPv1 posibilitatea de a transmite și informația de subrețea suportând astfel adresarea CIDR. Pentru a evita încărcarea inutilă a gazdelor ce nu sunt implicate în procesul de rutare, ruterele vor transmite tabela de rutare doar routerelor adiacente utilizând o adresă de tip multicast, 224.0.0.9
+*    Se utilizează update-uri periodice pentru a menține informația din tabelele de rutare corectă. Aceste update-uri sunt utilizate și în cazul în care un router nu mai funcționeaza în acest interval de 30 de secunde
+*    În momentul în care schimbăm topologia, folosim update-uri provocate pentru a propaga informația la noduri
+*    RIPv2 ne permite să realizăm autentificarea la nivel de interfață
+*    RIP realizează “routing by rumor” și este mult mai predispus la crearea buclelor față de celelate protocoale de rutare, deoarece acesta trimite întreaga sa tabelă la routerele adiacente. O dată primită aceasta tabelă, toate celelalte routere fac același lucru și, deoarece nu există o relație reală de vecin sau un calcul al rutelor, routerele au puține 
