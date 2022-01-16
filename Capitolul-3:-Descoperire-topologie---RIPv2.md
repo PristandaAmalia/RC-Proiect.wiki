@@ -8,6 +8,8 @@ Vom utiliza socket-uri UDP.
 
 
 # 3.2 Verificare funcționalitate
+
+![](https://i.postimg.cc/zBGLfdCj/Captur-de-ecran-2022-01-16-140620.jpg)
 Utilizând VirtualBox:
  Pornind de la o mașină virtuala de bază, am creat 6 clone, fiecare reprezentând un ruter.
  Pe fiecare ruter astfel creat am setat adresele IP pentru fiecare interfață. Verificăm conectivitatea dintre mașinile virtuale rulând comanda ping <adresa IP către care dorim să trimitem pachete>.
