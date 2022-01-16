@@ -57,7 +57,7 @@
 # 1.6 Prevenirea buclelor
 
  * Split Horizon:
->    Nu partajați rutele al căror Next Hop se potrivește cu interfața căreia îi trimit mesajul RIPv2
+>    Nu luați în considerare rutele al căror Next Hop se potrivește cu interfața căreia îi trimit mesajul RIPv2
 *  Route Poisoning:
 >   Trimiterea unei rute cu metrica infinit atunci când traseul eșuează
 *  Triggered Update:
