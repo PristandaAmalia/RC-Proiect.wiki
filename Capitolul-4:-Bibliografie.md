@@ -14,13 +14,13 @@
 # **_Cod_**
 ## 1. inspirat de la informațiile prezentate la https://pypi.org/project/netifaces/
 
-> *  for interface in netifaces.interfaces():
-> *      if interface != "lo" and interface != "enp0s3":
-> *          addr = netifaces.ifaddresses(interface)
-> *          ip = addr[netifaces.AF_INET][0]['addr']
-> *          ip_interfaces.append(ip)
-> *          netmask = addr[netifaces.AF_INET][0]['netmask']
-> *          netmask_interfaces.append(netmask)
+> >   for interface in netifaces.interfaces():
+> >       if interface != "lo" and interface != "enp0s3":
+> >           addr = netifaces.ifaddresses(interface)
+> >           ip = addr[netifaces.AF_INET][0]['addr']
+> >           ip_interfaces.append(ip)
+> >           netmask = addr[netifaces.AF_INET][0]['netmask']
+> >           netmask_interfaces.append(netmask)
 
 > lock = threading.Lock()
 Scop: Interfața "enp0s3" reprezintă conexiunea la internet, iar "lo" este pentru loopback. Adresele IP pentru legăturile dintre routere le-am trecut pe restul interfețelor disponibile pe mașina virtuală(enp0s8, enps09, enp0s10). Prin intermediul bibliotecii netifaces determinăm adresele IP si masca de rețea pentru fiecare interfață de pe ruter. Adresele IP le salvăm în vectorul ip_interfaces deoarece vom avea nevoie de ele ulterior pentru a crea socket-urile UDP.
