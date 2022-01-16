@@ -5,5 +5,5 @@
 Nicolae-Alexandru Botezatu
 
 ## **_Studenți:_**
-Cucoș Andreea, grupa 1307A
-Pristanda Amalia-Maria, grupa 1307A
+* Cucoș Andreea, grupa 1307A
+* Pristanda Amalia-Maria, grupa 1307A
