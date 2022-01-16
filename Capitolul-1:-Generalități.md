@@ -54,4 +54,14 @@
 > RIP începe să anunțe că ruta este invalidă.
 > Cât timp este activ nu se pot face update-uri pentru ruta respectivă, deci permite stabilizarea ei.
 
+# 1.6 Prevenirea buclelor
+
+ * Split Horizon:
+>    Nu partajați rutele al căror Next Hop se potrivește cu interfața căreia îi trimit mesajul RIPv2
+*  Route Poisoning:
+>   Trimiterea unei rute cu metrica infinit atunci când traseul eșuează
+*  Triggered Update:
+>  Trimiterea imediată al unui update despre ruta respectivă atunci când informațiile de rutare se schimbă
+
+
 
