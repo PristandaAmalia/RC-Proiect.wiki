@@ -1,4 +1,4 @@
-# 2.1 Creare Topologie
+# 3.1 Creare Topologie
 Vom utiliza socket-uri UDP. 
 ## Protocolul UDP
 > Protocolul UDP este un serviciu neorientat conexiune: nu se stabilește o conexiune între client și server. În acest sens, serverul nu așteaptă apeluri de conexiune, ci așteaptă direct datagrame de la clienți. Nu se garantează ordinea primirii mesajelor și nici prevenirea pierderilor pachetelor. 
@@ -7,7 +7,7 @@ Vom utiliza socket-uri UDP.
 În implementarea de față, fiecare interfață de pe ruter va fi un socket UDP. 
 
 
-# 2.2 Verificare funcționalitate
+# 3.2 Verificare funcționalitate
 Utilizând VirtualBox:
  Pornind de la o mașină virtuala de bază, am creat 6 clone, fiecare reprezentând un ruter.
  Pe fiecare ruter astfel creat am setat adresele IP pentru fiecare interfață. Verificăm conectivitatea dintre mașinile virtuale rulând comanda ping <adresa IP către care dorim să trimitem pachete>.
