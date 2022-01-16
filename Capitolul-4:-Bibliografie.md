@@ -25,18 +25,19 @@
 Scop: Interfața "enp0s3" reprezintă conexiunea la internet, iar "lo" este pentru loopback. Adresele IP pentru legăturile dintre routere le-am trecut pe restul interfețelor disponibile pe mașina virtuală(enp0s8, enps09, enp0s10). Prin intermediul bibliotecii netifaces determinăm adresele IP si masca de rețea pentru fiecare interfață de pe ruter. Adresele IP le salvăm în vectorul ip_interfaces deoarece vom avea nevoie de ele ulterior pentru a crea socket-urile UDP.
 
 ## 2. inspirat de la informațiile prezentate la https://stackoverflow.com/questions/5619685/conversion-from-ip-string-to-integer-and-backward-in-python
-
->  def ip2int(addr):
+```
+  def ip2int(addr):
       return struct.unpack("!I", socket.inet_aton(addr))[0]
 
   def int2ip(addr):
       return socket.inet_ntoa(struct.pack("!I", addr))
+```
 
 Scop: ne ajută la codificarea și decodificarea adreselor ip.
 
 ## 3.  inspirat de la informațiile prezentate la https://stackoverflow.com/questions/603852/how-do-you-udp-multicast-in-python
-
->  for ip in ip_interfaces:
+```
+  for ip in ip_interfaces:
              # send
              sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM, socket.IPPROTO_UDP)
              sock.setsockopt(socket.IPPROTO_IP, socket.IP_MULTICAST_TTL, 20)
@@ -50,5 +51,6 @@ Scop: ne ajută la codificarea și decodificarea adreselor ip.
              sock.setsockopt(socket.IPPROTO_IP, socket.IP_ADD_MEMBERSHIP, mreq)
 
              self.mcast_sock_list.append(sock)
+```
 
 Scop: crearea socket-urilor UDP pe interfețele de pe ruter.
