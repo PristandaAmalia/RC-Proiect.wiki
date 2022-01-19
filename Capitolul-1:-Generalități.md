@@ -11,7 +11,7 @@
 *   Datorită faptului ca acest protocol de rutare este de tip “distance vector” informația de rutare este determinată pe baza unui algoritm de tipul “shortest path”, spre exemplu algoritmul Bellman-Ford care determină calea optima de a ajunge la un nod distant ținând cont de câteva criterii de cost bine definite(numărul de hop-uri(noduri intermediare), lărgime bandă a conexiunii între 2 routere, etc.)
 
 ```
-Bellman- Ford funcționează prin supraestimarea lungimii căii de la vârful ales pentru pornire până la toate celelalte vârfuri, apoi relaxează în mod iterativ acele estimări prin găsirea a noi căi mai scurte decât cele estimate inițial.
+> Bellman- Ford funcționează prin supraestimarea lungimii căii de la vârful ales pentru pornire până la toate celelalte vârfuri, apoi relaxează în mod iterativ acele estimări prin găsirea a noi căi mai scurte decât cele estimate inițial.
 ```
  
 *   Dezavantaj al protocoalelor de rutare: trimit update-urile folosind pachete IP deci există probleme de securitate. Un router poate să accepte update-uri invalide inițiate de la un atacator, un router care este incorect configurat sau echipamentul conectat la rețea, care rulează un protocol de rețea, fără stiința utilizatorului.
