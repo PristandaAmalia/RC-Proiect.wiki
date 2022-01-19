@@ -35,11 +35,11 @@
 *  Routerele direct accesibile vor primi update-ul, își vor actualiza tabelele de rutare și vor genera propriile update-uri (actualizări de rutare) care vor reflecta modificările corespunzătoare;
 *  În cazul în care un update prezintă o valoare mai bună decât cea stocată în prezent în tabel, tabela de rutare trebuie actualizată cu această nouă informație. Această actualizare nu are grijă dacă expeditorul acesteia este, de asemenea, routerul care este în prezent selectat drept next-hop;
 *  Dacă o actualizare de rutare oferă o valoare mai rea decât cea stocată în prezent în tabel, tabela de rutare trebuie actualizată cu această informație dacă expeditorul acesteia este next-hop pentru această rețea(adresa next-hop din tabela este identică cu adresa sursă a update-ului). Actualizările de rutare cu o metrică mai rea sunt relevante doar dacă cineva de la acel router este menționat în intrarea efectivă în tabel;
+Mai pe scurt:
 ```
- Mai pe scurt:
- *  Fiecare router deține un director, care indică către alte rețele(intrările next-hop din tabelă) fără a cunoaște exact locația acestora;
- *   Datagramele urmează aceste “indicatoare” și în cele din urmă ating obiectivele lor;
- *   Informațiile despre aceste indicatoare se bazează pe actualizările de rutare.
+ Fiecare router deține un director, care indică către alte rețele(intrările next-hop din tabelă) fără a cunoaște exact locația acestora;
+ Datagramele urmează aceste “indicatoare” și în cele din urmă ating obiectivele lor;
+ Informațiile despre aceste indicatoare se bazează pe actualizările de rutare.
 ```
 # 1.5 Timere
 * Update Timer:
